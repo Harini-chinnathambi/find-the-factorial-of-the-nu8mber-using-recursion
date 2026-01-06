@@ -1,1 +1,19 @@
-# find-the-factorial-of-the-nu8mber-using-recursion
+PROGRAM:
+
+def fact(n):
+    if n==1:
+        f=1
+    else:
+            f=n*fact(n-1)
+    return f
+num=int(input("enter an integer:"))
+result=fact(num)
+print("the factorial of",num,"is",result)
+
+
+OUTPUT:
+
+enter an integer:2
+the factorial of 2 is 2
+
+
